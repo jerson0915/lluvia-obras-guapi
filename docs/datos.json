@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T06:36-05:00",
+ "actualizado": "2026-12-02T03:18-05:00",
  "ubicacion": {
   "nombre": "Guapi (casco urbano)",
   "latitud": 2.5744,
@@ -11,10 +11,10 @@
   "nombre": "Aeropuerto Guapi - AUT",
   "codigo_sensor": "0240",
   "anio_inicio": 2017,
-  "dias_validos": 1267,
+  "dias_validos": 1270,
   "dias_excluidos_sensor": 164,
   "primer_dia": "2017-01-01",
-  "ultimo_dia": "2026-11-28"
+  "ultimo_dia": "2026-12-01"
  },
  "jornada": {
   "hora_inicio": 7,
@@ -131,599 +131,292 @@
  ],
  "pronostico": [
   {
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-02",
    "dias_adelante": 0,
-   "lluvia_dia": 22.5,
-   "lluvia_jornada": 2.4,
-   "lluvia_3d": 37.1,
-   "prob_max": 99,
-   "ventana_seca": 0,
-   "ventana_inicio": null,
-   "ventana_fin": null,
-   "lluvia_normal_dia": 10.2,
-   "horas": [
-    {
-     "h": 0,
-     "mm": 0.4,
-     "prob": 92
-    },
-    {
-     "h": 1,
-     "mm": 0.4,
-     "prob": 94
-    },
-    {
-     "h": 2,
-     "mm": 7.4,
-     "prob": 95
-    },
-    {
-     "h": 3,
-     "mm": 1.3,
-     "prob": 96
-    },
-    {
-     "h": 4,
-     "mm": 0.7,
-     "prob": 94
-    },
-    {
-     "h": 5,
-     "mm": 0.4,
-     "prob": 89
-    },
-    {
-     "h": 6,
-     "mm": 0.2,
-     "prob": 82
-    },
-    {
-     "h": 7,
-     "mm": 0.3,
-     "prob": 75
-    },
-    {
-     "h": 8,
-     "mm": 0.2,
-     "prob": 68
-    },
-    {
-     "h": 9,
-     "mm": 0.1,
-     "prob": 61
-    },
-    {
-     "h": 10,
-     "mm": 0.1,
-     "prob": 59
-    },
-    {
-     "h": 11,
-     "mm": 0.1,
-     "prob": 67
-    },
-    {
-     "h": 12,
-     "mm": 0.1,
-     "prob": 81
-    },
-    {
-     "h": 13,
-     "mm": 0.2,
-     "prob": 92
-    },
-    {
-     "h": 14,
-     "mm": 0.1,
-     "prob": 96
-    },
-    {
-     "h": 15,
-     "mm": 0.6,
-     "prob": 98
-    },
-    {
-     "h": 16,
-     "mm": 0.6,
-     "prob": 98
-    },
-    {
-     "h": 17,
-     "mm": 1.1,
-     "prob": 99
-    },
-    {
-     "h": 18,
-     "mm": 0.8,
-     "prob": 98
-    },
-    {
-     "h": 19,
-     "mm": 2.1,
-     "prob": 96
-    },
-    {
-     "h": 20,
-     "mm": 1.5,
-     "prob": 91
-    },
-    {
-     "h": 21,
-     "mm": 1.5,
-     "prob": 84
-    },
-    {
-     "h": 22,
-     "mm": 0.4,
-     "prob": 78
-    },
-    {
-     "h": 23,
-     "mm": 1.9,
-     "prob": 73
-    }
-   ],
-   "semaforo": {
-    "concreto": {
-     "color": "rojo",
-     "motivos": [
-      "Mayor ventana seca en la jornada < 3 h"
-     ]
-    },
-    "excavacion": {
-     "color": "amarillo",
-     "motivos": [
-      "No cumple: Lluvia acumulada en 3 días <= 20 mm"
-     ]
-    },
-    "panete": {
-     "color": "rojo",
-     "motivos": [
-      "Mayor ventana seca en la jornada < 4 h"
-     ]
-    }
-   }
-  },
-  {
-   "fecha": "2026-12-01",
-   "dias_adelante": 1,
-   "lluvia_dia": 9.6,
-   "lluvia_jornada": 1.3,
-   "lluvia_3d": 46.3,
+   "lluvia_dia": 21.9,
+   "lluvia_jornada": 11.2,
+   "lluvia_3d": 66.5,
    "prob_max": 100,
    "ventana_seca": 0,
    "ventana_inicio": null,
    "ventana_fin": null,
-   "lluvia_normal_dia": 6.9,
+   "lluvia_normal_dia": 7.2,
    "horas": [
     {
      "h": 0,
      "mm": 0.5,
-     "prob": 68
+     "prob": 93
     },
     {
      "h": 1,
-     "mm": 0.3,
-     "prob": 63
-    },
-    {
-     "h": 2,
-     "mm": 0.4,
-     "prob": 57
-    },
-    {
-     "h": 3,
-     "mm": 1.1,
-     "prob": 51
-    },
-    {
-     "h": 4,
-     "mm": 0.2,
-     "prob": 47
-    },
-    {
-     "h": 5,
-     "mm": 0.1,
-     "prob": 46
-    },
-    {
-     "h": 6,
-     "mm": 0.0,
-     "prob": 48
-    },
-    {
-     "h": 7,
-     "mm": 0.1,
-     "prob": 51
-    },
-    {
-     "h": 8,
-     "mm": 0.2,
-     "prob": 55
-    },
-    {
-     "h": 9,
-     "mm": 0.1,
-     "prob": 59
-    },
-    {
-     "h": 10,
-     "mm": 0.0,
-     "prob": 65
-    },
-    {
-     "h": 11,
-     "mm": 0.1,
-     "prob": 72
-    },
-    {
-     "h": 12,
-     "mm": 0.1,
-     "prob": 80
-    },
-    {
-     "h": 13,
-     "mm": 0.1,
-     "prob": 86
-    },
-    {
-     "h": 14,
      "mm": 0.1,
      "prob": 90
     },
     {
-     "h": 15,
-     "mm": 0.3,
-     "prob": 94
-    },
-    {
-     "h": 16,
-     "mm": 0.2,
-     "prob": 96
-    },
-    {
-     "h": 17,
-     "mm": 2.5,
-     "prob": 98
-    },
-    {
-     "h": 18,
-     "mm": 1.0,
-     "prob": 100
-    },
-    {
-     "h": 19,
-     "mm": 0.3,
-     "prob": 100
-    },
-    {
-     "h": 20,
-     "mm": 1.5,
-     "prob": 99
-    },
-    {
-     "h": 21,
-     "mm": 0.2,
-     "prob": 96
-    },
-    {
-     "h": 22,
-     "mm": 0.2,
-     "prob": 92
-    },
-    {
-     "h": 23,
-     "mm": 0.0,
-     "prob": 85
-    }
-   ],
-   "semaforo": {
-    "concreto": {
-     "color": "rojo",
-     "motivos": [
-      "Mayor ventana seca en la jornada < 3 h"
-     ]
-    },
-    "excavacion": {
-     "color": "amarillo",
-     "motivos": [
-      "No cumple: Lluvia acumulada en 3 días <= 20 mm"
-     ]
-    },
-    "panete": {
-     "color": "rojo",
-     "motivos": [
-      "Mayor ventana seca en la jornada < 4 h"
-     ]
-    }
-   }
-  },
-  {
-   "fecha": "2026-12-02",
-   "dias_adelante": 2,
-   "lluvia_dia": 12.8,
-   "lluvia_jornada": 10.8,
-   "lluvia_3d": 44.9,
-   "prob_max": 100,
-   "ventana_seca": 4,
-   "ventana_inicio": 7,
-   "ventana_fin": 11,
-   "lluvia_normal_dia": 6.9,
-   "horas": [
-    {
-     "h": 0,
-     "mm": 0.3,
-     "prob": 76
-    },
-    {
-     "h": 1,
-     "mm": 0.3,
-     "prob": 69
-    },
-    {
      "h": 2,
      "mm": 0.0,
-     "prob": 66
+     "prob": 85
     },
     {
      "h": 3,
      "mm": 0.0,
-     "prob": 64
+     "prob": 79
     },
     {
      "h": 4,
-     "mm": 0.0,
-     "prob": 61
+     "mm": 0.1,
+     "prob": 73
     },
     {
      "h": 5,
      "mm": 0.0,
-     "prob": 54
+     "prob": 69
     },
     {
      "h": 6,
      "mm": 0.0,
-     "prob": 47
+     "prob": 66
     },
     {
      "h": 7,
      "mm": 0.0,
-     "prob": 41
+     "prob": 63
     },
     {
      "h": 8,
      "mm": 0.0,
-     "prob": 38
+     "prob": 59
     },
     {
      "h": 9,
      "mm": 0.0,
-     "prob": 36
+     "prob": 54
     },
     {
      "h": 10,
-     "mm": 0.1,
-     "prob": 41
+     "mm": 0.0,
+     "prob": 55
     },
     {
      "h": 11,
-     "mm": 0.1,
-     "prob": 56
+     "mm": 0.0,
+     "prob": 65
     },
     {
      "h": 12,
      "mm": 0.3,
-     "prob": 76
+     "prob": 80
     },
     {
      "h": 13,
-     "mm": 4.1,
+     "mm": 0.2,
      "prob": 92
     },
     {
      "h": 14,
-     "mm": 2.3,
-     "prob": 98
+     "mm": 3.1,
+     "prob": 97
     },
     {
      "h": 15,
-     "mm": 1.7,
-     "prob": 100
+     "mm": 2.2,
+     "prob": 99
     },
     {
      "h": 16,
-     "mm": 2.2,
+     "mm": 5.4,
      "prob": 100
     },
     {
      "h": 17,
-     "mm": 0.8,
+     "mm": 3.2,
      "prob": 100
     },
     {
      "h": 18,
-     "mm": 0.3,
-     "prob": 99
+     "mm": 1.4,
+     "prob": 100
     },
     {
      "h": 19,
-     "mm": 0.2,
-     "prob": 96
+     "mm": 0.5,
+     "prob": 100
     },
     {
      "h": 20,
-     "mm": 0.1,
-     "prob": 92
+     "mm": 0.9,
+     "prob": 99
     },
     {
      "h": 21,
-     "mm": 0.0,
-     "prob": 87
+     "mm": 1.1,
+     "prob": 99
     },
     {
      "h": 22,
-     "mm": 0.0,
-     "prob": 82
+     "mm": 1.9,
+     "prob": 96
     },
     {
      "h": 23,
-     "mm": 0.0,
-     "prob": 76
+     "mm": 1.0,
+     "prob": 91
     }
    ],
    "semaforo": {
     "concreto": {
      "color": "rojo",
      "motivos": [
-      "Lluvia en la jornada >= 10 mm"
+      "Lluvia en la jornada >= 10 mm",
+      "Mayor ventana seca en la jornada < 3 h"
      ]
     },
     "excavacion": {
-     "color": "amarillo",
+     "color": "rojo",
      "motivos": [
-      "No cumple: Lluvia en la jornada <= 5 mm",
-      "No cumple: Lluvia acumulada en 3 días <= 20 mm"
+      "Lluvia acumulada en 3 días >= 50 mm"
      ]
     },
     "panete": {
      "color": "rojo",
      "motivos": [
-      "Lluvia en la jornada >= 5 mm"
+      "Lluvia en la jornada >= 5 mm",
+      "Mayor ventana seca en la jornada < 4 h"
      ]
     }
    }
   },
   {
    "fecha": "2026-12-03",
-   "dias_adelante": 3,
-   "lluvia_dia": 10.8,
+   "dias_adelante": 1,
+   "lluvia_dia": 30.3,
    "lluvia_jornada": 3.4,
-   "lluvia_3d": 33.2,
-   "prob_max": 93,
+   "lluvia_3d": 77.1,
+   "prob_max": 98,
    "ventana_seca": 2,
    "ventana_inicio": 8,
    "ventana_fin": 10,
-   "lluvia_normal_dia": 6.9,
+   "lluvia_normal_dia": 7.2,
    "horas": [
     {
      "h": 0,
-     "mm": 0.0,
-     "prob": 70
-    },
-    {
-     "h": 1,
-     "mm": 0.0,
-     "prob": 65
-    },
-    {
-     "h": 2,
-     "mm": 0.0,
-     "prob": 63
-    },
-    {
-     "h": 3,
-     "mm": 0.1,
-     "prob": 62
-    },
-    {
-     "h": 4,
-     "mm": 0.5,
-     "prob": 61
-    },
-    {
-     "h": 5,
-     "mm": 0.7,
-     "prob": 59
-    },
-    {
-     "h": 6,
-     "mm": 0.3,
-     "prob": 56
-    },
-    {
-     "h": 7,
-     "mm": 0.1,
-     "prob": 51
-    },
-    {
-     "h": 8,
-     "mm": 0.0,
-     "prob": 38
-    },
-    {
-     "h": 9,
-     "mm": 0.0,
-     "prob": 22
-    },
-    {
-     "h": 10,
-     "mm": 0.2,
-     "prob": 16
-    },
-    {
-     "h": 11,
-     "mm": 0.1,
-     "prob": 28
-    },
-    {
-     "h": 12,
-     "mm": 0.2,
-     "prob": 51
-    },
-    {
-     "h": 13,
-     "mm": 0.1,
-     "prob": 69
-    },
-    {
-     "h": 14,
-     "mm": 0.9,
-     "prob": 78
-    },
-    {
-     "h": 15,
      "mm": 0.9,
      "prob": 84
     },
     {
-     "h": 16,
+     "h": 1,
+     "mm": 2.2,
+     "prob": 78
+    },
+    {
+     "h": 2,
+     "mm": 3.6,
+     "prob": 73
+    },
+    {
+     "h": 3,
+     "mm": 2.5,
+     "prob": 67
+    },
+    {
+     "h": 4,
+     "mm": 2.1,
+     "prob": 63
+    },
+    {
+     "h": 5,
+     "mm": 1.9,
+     "prob": 60
+    },
+    {
+     "h": 6,
+     "mm": 1.3,
+     "prob": 58
+    },
+    {
+     "h": 7,
+     "mm": 0.5,
+     "prob": 55
+    },
+    {
+     "h": 8,
+     "mm": 0.0,
+     "prob": 47
+    },
+    {
+     "h": 9,
+     "mm": 0.0,
+     "prob": 38
+    },
+    {
+     "h": 10,
+     "mm": 0.2,
+     "prob": 37
+    },
+    {
+     "h": 11,
+     "mm": 0.5,
+     "prob": 51
+    },
+    {
+     "h": 12,
+     "mm": 0.4,
+     "prob": 73
+    },
+    {
+     "h": 13,
+     "mm": 0.1,
+     "prob": 90
+    },
+    {
+     "h": 14,
+     "mm": 0.2,
+     "prob": 96
+    },
+    {
+     "h": 15,
      "mm": 0.9,
-     "prob": 88
+     "prob": 98
+    },
+    {
+     "h": 16,
+     "mm": 0.6,
+     "prob": 98
     },
     {
      "h": 17,
-     "mm": 0.8,
-     "prob": 90
+     "mm": 1.4,
+     "prob": 98
     },
     {
      "h": 18,
-     "mm": 0.8,
-     "prob": 90
+     "mm": 0.6,
+     "prob": 96
     },
     {
      "h": 19,
-     "mm": 0.8,
-     "prob": 90
+     "mm": 1.2,
+     "prob": 94
     },
     {
      "h": 20,
-     "mm": 0.5,
-     "prob": 91
-    },
-    {
-     "h": 21,
-     "mm": 0.5,
-     "prob": 93
-    },
-    {
-     "h": 22,
-     "mm": 0.5,
+     "mm": 1.2,
      "prob": 92
     },
     {
+     "h": 21,
+     "mm": 2.1,
+     "prob": 90
+    },
+    {
+     "h": 22,
+     "mm": 1.6,
+     "prob": 88
+    },
+    {
      "h": 23,
-     "mm": 1.9,
-     "prob": 87
+     "mm": 4.3,
+     "prob": 86
     }
    ],
    "semaforo": {
@@ -734,9 +427,9 @@
      ]
     },
     "excavacion": {
-     "color": "amarillo",
+     "color": "rojo",
      "motivos": [
-      "No cumple: Lluvia acumulada en 3 días <= 20 mm"
+      "Lluvia acumulada en 3 días >= 50 mm"
      ]
     },
     "panete": {
@@ -749,154 +442,155 @@
   },
   {
    "fecha": "2026-12-04",
-   "dias_adelante": 4,
-   "lluvia_dia": 26.3,
-   "lluvia_jornada": 3.6,
-   "lluvia_3d": 49.9,
-   "prob_max": 82,
-   "ventana_seca": 3,
-   "ventana_inicio": 11,
-   "ventana_fin": 14,
-   "lluvia_normal_dia": 6.9,
+   "dias_adelante": 2,
+   "lluvia_dia": 34.1,
+   "lluvia_jornada": 11.7,
+   "lluvia_3d": 86.3,
+   "prob_max": 93,
+   "ventana_seca": 1,
+   "ventana_inicio": 10,
+   "ventana_fin": 11,
+   "lluvia_normal_dia": 7.2,
    "horas": [
     {
      "h": 0,
-     "mm": 1.9,
-     "prob": 79
+     "mm": 2.8,
+     "prob": 84
     },
     {
      "h": 1,
      "mm": 1.9,
-     "prob": 73
+     "prob": 82
     },
     {
      "h": 2,
-     "mm": 0.6,
-     "prob": 69
+     "mm": 3.1,
+     "prob": 82
     },
     {
      "h": 3,
-     "mm": 0.6,
-     "prob": 66
+     "mm": 3.4,
+     "prob": 83
     },
     {
      "h": 4,
-     "mm": 0.6,
-     "prob": 63
+     "mm": 2.3,
+     "prob": 82
     },
     {
      "h": 5,
-     "mm": 0.9,
-     "prob": 59
+     "mm": 2.3,
+     "prob": 80
     },
     {
      "h": 6,
-     "mm": 0.9,
-     "prob": 54
+     "mm": 1.7,
+     "prob": 76
     },
     {
      "h": 7,
-     "mm": 0.9,
-     "prob": 49
+     "mm": 1.7,
+     "prob": 71
     },
     {
      "h": 8,
-     "mm": 0.3,
-     "prob": 42
+     "mm": 1.0,
+     "prob": 63
     },
     {
      "h": 9,
-     "mm": 0.3,
-     "prob": 35
+     "mm": 0.2,
+     "prob": 53
     },
     {
      "h": 10,
-     "mm": 0.3,
-     "prob": 31
+     "mm": 0.1,
+     "prob": 49
     },
     {
      "h": 11,
      "mm": 0.0,
-     "prob": 33
+     "prob": 55
     },
     {
      "h": 12,
-     "mm": 0.0,
-     "prob": 39
+     "mm": 0.2,
+     "prob": 66
     },
     {
      "h": 13,
-     "mm": 0.0,
-     "prob": 47
+     "mm": 0.2,
+     "prob": 76
     },
     {
      "h": 14,
-     "mm": 0.6,
-     "prob": 59
+     "mm": 0.9,
+     "prob": 83
     },
     {
      "h": 15,
-     "mm": 0.6,
-     "prob": 73
+     "mm": 3.5,
+     "prob": 88
     },
     {
      "h": 16,
-     "mm": 0.6,
-     "prob": 82
+     "mm": 3.9,
+     "prob": 92
     },
     {
      "h": 17,
-     "mm": 2.3,
-     "prob": 81
+     "mm": 0.9,
+     "prob": 93
     },
     {
      "h": 18,
-     "mm": 2.3,
-     "prob": 75
+     "mm": 0.4,
+     "prob": 91
     },
     {
      "h": 19,
      "mm": 2.3,
-     "prob": 71
+     "prob": 90
     },
     {
      "h": 20,
-     "mm": 2.6,
-     "prob": 71
+     "mm": 0.9,
+     "prob": 90
     },
     {
      "h": 21,
-     "mm": 2.6,
-     "prob": 73
+     "mm": 0.3,
+     "prob": 90
     },
     {
      "h": 22,
-     "mm": 2.6,
-     "prob": 73
+     "mm": 0.1,
+     "prob": 90
     },
     {
      "h": 23,
-     "mm": 0.6,
-     "prob": 68
+     "mm": 0.0,
+     "prob": 89
     }
    ],
    "semaforo": {
     "concreto": {
-     "color": "amarillo",
+     "color": "rojo",
      "motivos": [
-      "No cumple: Lluvia en la jornada <= 2 mm",
-      "No cumple: Mayor ventana seca en la jornada >= 6 h"
+      "Lluvia en la jornada >= 10 mm",
+      "Mayor ventana seca en la jornada < 3 h"
      ]
     },
     "excavacion": {
-     "color": "amarillo",
+     "color": "rojo",
      "motivos": [
-      "No cumple: Lluvia acumulada en 3 días <= 20 mm"
+      "Lluvia acumulada en 3 días >= 50 mm"
      ]
     },
     "panete": {
      "color": "rojo",
      "motivos": [
+      "Lluvia en la jornada >= 5 mm",
       "Mayor ventana seca en la jornada < 4 h"
      ]
     }
@@ -904,141 +598,142 @@
   },
   {
    "fecha": "2026-12-05",
-   "dias_adelante": 5,
-   "lluvia_dia": 16.4,
-   "lluvia_jornada": 7.8,
-   "lluvia_3d": 53.5,
-   "prob_max": 99,
-   "ventana_seca": 1,
-   "ventana_inicio": 7,
-   "ventana_fin": 8,
-   "lluvia_normal_dia": 6.9,
+   "dias_adelante": 3,
+   "lluvia_dia": 25.3,
+   "lluvia_jornada": 10.9,
+   "lluvia_3d": 89.7,
+   "prob_max": 98,
+   "ventana_seca": 0,
+   "ventana_inicio": null,
+   "ventana_fin": null,
+   "lluvia_normal_dia": 7.2,
    "horas": [
     {
      "h": 0,
-     "mm": 0.6,
-     "prob": 61
+     "mm": 0.0,
+     "prob": 88
     },
     {
      "h": 1,
-     "mm": 0.6,
-     "prob": 55
+     "mm": 0.0,
+     "prob": 86
     },
     {
      "h": 2,
-     "mm": 0.1,
-     "prob": 50
+     "mm": 0.0,
+     "prob": 84
     },
     {
      "h": 3,
-     "mm": 0.1,
-     "prob": 45
-    },
-    {
-     "h": 4,
-     "mm": 0.1,
-     "prob": 41
-    },
-    {
-     "h": 5,
      "mm": 0.0,
-     "prob": 38
-    },
-    {
-     "h": 6,
-     "mm": 0.0,
-     "prob": 35
-    },
-    {
-     "h": 7,
-     "mm": 0.0,
-     "prob": 33
-    },
-    {
-     "h": 8,
-     "mm": 0.8,
-     "prob": 28
-    },
-    {
-     "h": 9,
-     "mm": 0.8,
-     "prob": 24
-    },
-    {
-     "h": 10,
-     "mm": 0.8,
-     "prob": 25
-    },
-    {
-     "h": 11,
-     "mm": 0.3,
-     "prob": 37
-    },
-    {
-     "h": 12,
-     "mm": 0.3,
-     "prob": 55
-    },
-    {
-     "h": 13,
-     "mm": 0.3,
-     "prob": 71
-    },
-    {
-     "h": 14,
-     "mm": 1.5,
      "prob": 82
     },
     {
+     "h": 4,
+     "mm": 0.0,
+     "prob": 80
+    },
+    {
+     "h": 5,
+     "mm": 0.6,
+     "prob": 78
+    },
+    {
+     "h": 6,
+     "mm": 1.8,
+     "prob": 76
+    },
+    {
+     "h": 7,
+     "mm": 0.7,
+     "prob": 73
+    },
+    {
+     "h": 8,
+     "mm": 0.2,
+     "prob": 69
+    },
+    {
+     "h": 9,
+     "mm": 0.0,
+     "prob": 65
+    },
+    {
+     "h": 10,
+     "mm": 0.0,
+     "prob": 63
+    },
+    {
+     "h": 11,
+     "mm": 0.0,
+     "prob": 65
+    },
+    {
+     "h": 12,
+     "mm": 0.2,
+     "prob": 70
+    },
+    {
+     "h": 13,
+     "mm": 0.2,
+     "prob": 76
+    },
+    {
+     "h": 14,
+     "mm": 3.2,
+     "prob": 83
+    },
+    {
      "h": 15,
-     "mm": 1.5,
-     "prob": 92
+     "mm": 3.2,
+     "prob": 91
     },
     {
      "h": 16,
-     "mm": 1.5,
-     "prob": 98
+     "mm": 3.2,
+     "prob": 96
     },
     {
      "h": 17,
-     "mm": 0.9,
-     "prob": 99
-    },
-    {
-     "h": 18,
-     "mm": 0.9,
+     "mm": 1.9,
      "prob": 98
     },
     {
+     "h": 18,
+     "mm": 1.9,
+     "prob": 97
+    },
+    {
      "h": 19,
-     "mm": 0.9,
+     "mm": 1.9,
      "prob": 96
     },
     {
      "h": 20,
-     "mm": 1.1,
-     "prob": 96
-    },
-    {
-     "h": 21,
-     "mm": 1.1,
-     "prob": 96
-    },
-    {
-     "h": 22,
-     "mm": 1.1,
+     "mm": 1.5,
      "prob": 95
     },
     {
+     "h": 21,
+     "mm": 1.5,
+     "prob": 94
+    },
+    {
+     "h": 22,
+     "mm": 1.5,
+     "prob": 90
+    },
+    {
      "h": 23,
-     "mm": 1.1,
-     "prob": 93
+     "mm": 1.8,
+     "prob": 82
     }
    ],
    "semaforo": {
     "concreto": {
      "color": "rojo",
      "motivos": [
+      "Lluvia en la jornada >= 10 mm",
       "Mayor ventana seca en la jornada < 3 h"
      ]
     },
@@ -1059,135 +754,135 @@
   },
   {
    "fecha": "2026-12-06",
-   "dias_adelante": 6,
-   "lluvia_dia": 20.6,
-   "lluvia_jornada": 6.7,
-   "lluvia_3d": 63.3,
-   "prob_max": 96,
+   "dias_adelante": 4,
+   "lluvia_dia": 17.7,
+   "lluvia_jornada": 8.7,
+   "lluvia_3d": 77.1,
+   "prob_max": 97,
    "ventana_seca": 0,
    "ventana_inicio": null,
    "ventana_fin": null,
-   "lluvia_normal_dia": 6.9,
+   "lluvia_normal_dia": 7.2,
    "horas": [
     {
      "h": 0,
-     "mm": 1.1,
-     "prob": 91
+     "mm": 1.8,
+     "prob": 71
     },
     {
      "h": 1,
-     "mm": 1.1,
-     "prob": 88
-    },
-    {
-     "h": 2,
-     "mm": 0.1,
-     "prob": 84
-    },
-    {
-     "h": 3,
-     "mm": 0.1,
-     "prob": 78
-    },
-    {
-     "h": 4,
-     "mm": 0.1,
-     "prob": 73
-    },
-    {
-     "h": 5,
-     "mm": 0.1,
-     "prob": 68
-    },
-    {
-     "h": 6,
-     "mm": 0.1,
+     "mm": 1.8,
      "prob": 63
     },
     {
+     "h": 2,
+     "mm": 1.1,
+     "prob": 59
+    },
+    {
+     "h": 3,
+     "mm": 1.1,
+     "prob": 58
+    },
+    {
+     "h": 4,
+     "mm": 1.1,
+     "prob": 57
+    },
+    {
+     "h": 5,
+     "mm": 0.6,
+     "prob": 58
+    },
+    {
+     "h": 6,
+     "mm": 0.6,
+     "prob": 59
+    },
+    {
      "h": 7,
-     "mm": 0.1,
+     "mm": 0.6,
      "prob": 59
     },
     {
      "h": 8,
-     "mm": 0.1,
+     "mm": 0.9,
      "prob": 56
     },
     {
      "h": 9,
-     "mm": 0.1,
-     "prob": 53
+     "mm": 0.9,
+     "prob": 51
     },
     {
      "h": 10,
-     "mm": 0.1,
-     "prob": 52
+     "mm": 0.9,
+     "prob": 49
     },
     {
      "h": 11,
-     "mm": 0.1,
-     "prob": 51
+     "mm": 1.1,
+     "prob": 50
     },
     {
      "h": 12,
-     "mm": 0.1,
-     "prob": 51
-    },
-    {
-     "h": 13,
-     "mm": 0.1,
+     "mm": 1.1,
      "prob": 53
     },
     {
-     "h": 14,
-     "mm": 2.0,
+     "h": 13,
+     "mm": 1.1,
      "prob": 59
     },
     {
+     "h": 14,
+     "mm": 0.7,
+     "prob": 70
+    },
+    {
      "h": 15,
-     "mm": 2.0,
-     "prob": 67
+     "mm": 0.7,
+     "prob": 84
     },
     {
      "h": 16,
-     "mm": 2.0,
-     "prob": 75
-    },
-    {
-     "h": 17,
-     "mm": 2.0,
-     "prob": 83
-    },
-    {
-     "h": 18,
-     "mm": 2.0,
-     "prob": 91
-    },
-    {
-     "h": 19,
-     "mm": 2.0,
-     "prob": 96
-    },
-    {
-     "h": 20,
-     "mm": 1.3,
-     "prob": 96
-    },
-    {
-     "h": 21,
-     "mm": 1.3,
+     "mm": 0.7,
      "prob": 94
     },
     {
-     "h": 22,
-     "mm": 1.3,
+     "h": 17,
+     "mm": 0.2,
+     "prob": 97
+    },
+    {
+     "h": 18,
+     "mm": 0.2,
+     "prob": 97
+    },
+    {
+     "h": 19,
+     "mm": 0.2,
+     "prob": 94
+    },
+    {
+     "h": 20,
+     "mm": 0.1,
      "prob": 90
     },
     {
+     "h": 21,
+     "mm": 0.1,
+     "prob": 83
+    },
+    {
+     "h": 22,
+     "mm": 0.1,
+     "prob": 76
+    },
+    {
      "h": 23,
-     "mm": 1.3,
-     "prob": 86
+     "mm": 0.0,
+     "prob": 67
     }
    ],
    "semaforo": {
@@ -1208,6 +903,316 @@
      "motivos": [
       "Lluvia en la jornada >= 5 mm",
       "Mayor ventana seca en la jornada < 4 h"
+     ]
+    }
+   }
+  },
+  {
+   "fecha": "2026-12-07",
+   "dias_adelante": 5,
+   "lluvia_dia": 7.2,
+   "lluvia_jornada": 2.0,
+   "lluvia_3d": 50.2,
+   "prob_max": 71,
+   "ventana_seca": 4,
+   "ventana_inicio": 8,
+   "ventana_fin": 12,
+   "lluvia_normal_dia": 7.2,
+   "horas": [
+    {
+     "h": 0,
+     "mm": 0.0,
+     "prob": 58
+    },
+    {
+     "h": 1,
+     "mm": 0.0,
+     "prob": 51
+    },
+    {
+     "h": 2,
+     "mm": 0.2,
+     "prob": 49
+    },
+    {
+     "h": 3,
+     "mm": 0.2,
+     "prob": 51
+    },
+    {
+     "h": 4,
+     "mm": 0.2,
+     "prob": 51
+    },
+    {
+     "h": 5,
+     "mm": 1.1,
+     "prob": 49
+    },
+    {
+     "h": 6,
+     "mm": 1.1,
+     "prob": 46
+    },
+    {
+     "h": 7,
+     "mm": 1.1,
+     "prob": 43
+    },
+    {
+     "h": 8,
+     "mm": 0.0,
+     "prob": 39
+    },
+    {
+     "h": 9,
+     "mm": 0.0,
+     "prob": 35
+    },
+    {
+     "h": 10,
+     "mm": 0.0,
+     "prob": 35
+    },
+    {
+     "h": 11,
+     "mm": 0.1,
+     "prob": 41
+    },
+    {
+     "h": 12,
+     "mm": 0.1,
+     "prob": 51
+    },
+    {
+     "h": 13,
+     "mm": 0.1,
+     "prob": 59
+    },
+    {
+     "h": 14,
+     "mm": 0.2,
+     "prob": 62
+    },
+    {
+     "h": 15,
+     "mm": 0.2,
+     "prob": 63
+    },
+    {
+     "h": 16,
+     "mm": 0.2,
+     "prob": 64
+    },
+    {
+     "h": 17,
+     "mm": 0.0,
+     "prob": 67
+    },
+    {
+     "h": 18,
+     "mm": 0.0,
+     "prob": 69
+    },
+    {
+     "h": 19,
+     "mm": 0.0,
+     "prob": 71
+    },
+    {
+     "h": 20,
+     "mm": 0.6,
+     "prob": 70
+    },
+    {
+     "h": 21,
+     "mm": 0.6,
+     "prob": 68
+    },
+    {
+     "h": 22,
+     "mm": 0.6,
+     "prob": 66
+    },
+    {
+     "h": 23,
+     "mm": 0.6,
+     "prob": 63
+    }
+   ],
+   "semaforo": {
+    "concreto": {
+     "color": "amarillo",
+     "motivos": [
+      "No cumple: Mayor ventana seca en la jornada >= 6 h"
+     ]
+    },
+    "excavacion": {
+     "color": "rojo",
+     "motivos": [
+      "Lluvia acumulada en 3 días >= 50 mm"
+     ]
+    },
+    "panete": {
+     "color": "amarillo",
+     "motivos": [
+      "No cumple: Lluvia en la jornada <= 1 mm",
+      "No cumple: Mayor ventana seca en la jornada >= 8 h"
+     ]
+    }
+   }
+  },
+  {
+   "fecha": "2026-12-08",
+   "dias_adelante": 6,
+   "lluvia_dia": 9.4,
+   "lluvia_jornada": 3.8,
+   "lluvia_3d": 34.3,
+   "prob_max": 84,
+   "ventana_seca": 6,
+   "ventana_inicio": 8,
+   "ventana_fin": 14,
+   "lluvia_normal_dia": 7.2,
+   "horas": [
+    {
+     "h": 0,
+     "mm": 0.6,
+     "prob": 60
+    },
+    {
+     "h": 1,
+     "mm": 0.6,
+     "prob": 57
+    },
+    {
+     "h": 2,
+     "mm": 0.2,
+     "prob": 54
+    },
+    {
+     "h": 3,
+     "mm": 0.2,
+     "prob": 51
+    },
+    {
+     "h": 4,
+     "mm": 0.2,
+     "prob": 48
+    },
+    {
+     "h": 5,
+     "mm": 0.2,
+     "prob": 45
+    },
+    {
+     "h": 6,
+     "mm": 0.2,
+     "prob": 43
+    },
+    {
+     "h": 7,
+     "mm": 0.2,
+     "prob": 41
+    },
+    {
+     "h": 8,
+     "mm": 0.1,
+     "prob": 39
+    },
+    {
+     "h": 9,
+     "mm": 0.1,
+     "prob": 38
+    },
+    {
+     "h": 10,
+     "mm": 0.1,
+     "prob": 38
+    },
+    {
+     "h": 11,
+     "mm": 0.1,
+     "prob": 38
+    },
+    {
+     "h": 12,
+     "mm": 0.1,
+     "prob": 40
+    },
+    {
+     "h": 13,
+     "mm": 0.1,
+     "prob": 43
+    },
+    {
+     "h": 14,
+     "mm": 1.0,
+     "prob": 49
+    },
+    {
+     "h": 15,
+     "mm": 1.0,
+     "prob": 57
+    },
+    {
+     "h": 16,
+     "mm": 1.0,
+     "prob": 65
+    },
+    {
+     "h": 17,
+     "mm": 1.0,
+     "prob": 72
+    },
+    {
+     "h": 18,
+     "mm": 1.0,
+     "prob": 80
+    },
+    {
+     "h": 19,
+     "mm": 1.0,
+     "prob": 84
+    },
+    {
+     "h": 20,
+     "mm": 0.1,
+     "prob": 84
+    },
+    {
+     "h": 21,
+     "mm": 0.1,
+     "prob": 82
+    },
+    {
+     "h": 22,
+     "mm": 0.1,
+     "prob": 79
+    },
+    {
+     "h": 23,
+     "mm": 0.1,
+     "prob": 76
+    }
+   ],
+   "semaforo": {
+    "concreto": {
+     "color": "amarillo",
+     "motivos": [
+      "No cumple: Lluvia en la jornada <= 2 mm"
+     ]
+    },
+    "excavacion": {
+     "color": "amarillo",
+     "motivos": [
+      "No cumple: Lluvia acumulada en 3 días <= 20 mm"
+     ]
+    },
+    "panete": {
+     "color": "amarillo",
+     "motivos": [
+      "No cumple: Lluvia en la jornada <= 1 mm",
+      "No cumple: Mayor ventana seca en la jornada >= 8 h"
      ]
     }
    }
@@ -1865,7 +1870,7 @@
   {
    "mes": 11,
    "nombre": "Nov",
-   "dias_validos": 101,
+   "dias_validos": 103,
    "anios": [
     "2017",
     "2018",
@@ -1881,7 +1886,7 @@
    "pct_dias_muy_fuertes": 3,
    "ventana_seca_mediana": 10,
    "prob_lluvia_hora": [
-    15,
+    16,
     18,
     17,
     23,
@@ -1902,56 +1907,57 @@
     11,
     15,
     13,
-    21,
+    20,
     17,
-    18
+    19
    ],
    "semaforo": {
     "concreto": {
-     "verde": 68,
-     "amarillo": 21,
+     "verde": 69,
+     "amarillo": 20,
      "rojo": 11,
-     "dias": 101
+     "dias": 103
     },
     "excavacion": {
-     "verde": 44,
-     "amarillo": 35,
+     "verde": 45,
+     "amarillo": 34,
      "rojo": 21,
-     "dias": 95
+     "dias": 97
     },
     "panete": {
-     "verde": 57,
-     "amarillo": 27,
+     "verde": 58,
+     "amarillo": 26,
      "rojo": 16,
-     "dias": 101
+     "dias": 103
     }
    }
   },
   {
    "mes": 12,
    "nombre": "Dic",
-   "dias_validos": 98,
+   "dias_validos": 99,
    "anios": [
     "2017",
     "2018",
     "2022",
-    "2025"
+    "2025",
+    "2026"
    ],
    "confiabilidad": "media-baja",
-   "lluvia_media_dia": 6.9,
-   "lluvia_tipica_mes": 215,
-   "pct_dias_lluvia": 69,
-   "pct_dias_fuertes": 10,
+   "lluvia_media_dia": 7.2,
+   "lluvia_tipica_mes": 225,
+   "pct_dias_lluvia": 70,
+   "pct_dias_fuertes": 11,
    "pct_dias_muy_fuertes": 0,
-   "ventana_seca_mediana": 10.0,
+   "ventana_seca_mediana": 10,
    "prob_lluvia_hora": [
+    14,
     13,
     13,
     13,
-    12,
-    12,
+    13,
+    9,
     8,
-    7,
     8,
     7,
     6,
@@ -1975,19 +1981,19 @@
      "verde": 78,
      "amarillo": 16,
      "rojo": 6,
-     "dias": 98
+     "dias": 99
     },
     "excavacion": {
-     "verde": 56,
+     "verde": 55,
      "amarillo": 34,
-     "rojo": 10,
-     "dias": 90
+     "rojo": 11,
+     "dias": 91
     },
     "panete": {
-     "verde": 74,
+     "verde": 75,
      "amarillo": 12,
-     "rojo": 14,
-     "dias": 98
+     "rojo": 13,
+     "dias": 99
     }
    }
   }
@@ -2049,9 +2055,9 @@
   },
   {
    "anio": 2026,
-   "dias_validos": 212,
-   "lluvia_total": 3144,
-   "lluvia_media_dia": 14.8
+   "dias_validos": 215,
+   "lluvia_total": 3202,
+   "lluvia_media_dia": 14.9
   }
  ],
  "dias_mas_lluviosos": [
